@@ -24,7 +24,7 @@ function App() {
   return (
     <div className="outside-container">
       <div className="inside-container">
-        <h2>Random Joke</h2>
+        <h1>Random Joke</h1>
         <p>Click the button to fetch a fresh one.</p>
 
         <button onClick={fetchJoke} disabled={loading}>
@@ -39,7 +39,7 @@ function App() {
           {!loading && error && (
             <div>
               <p style={{ color: "red" }}>{error}</p>
-              <p style={{ color: "blue" }}>Try again</p>
+              <button style={{ color: "blue" }}>Try again</button>
             </div>
           )}
 
