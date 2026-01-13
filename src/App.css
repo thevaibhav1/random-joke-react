@@ -1,0 +1,13 @@
+.outside-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+     
+}
+.inside-container{
+  padding: 20px;
+  background-color: gray;
+    text-align: center;
+
+} 
