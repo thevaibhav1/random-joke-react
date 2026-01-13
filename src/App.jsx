@@ -1,4 +1,3 @@
-import { colors } from "@mui/material";
 import { useState } from "react";
 import "./App.css";
 function App() {
